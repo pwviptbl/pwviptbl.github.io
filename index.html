@@ -670,6 +670,11 @@
         transition-duration: 0.01ms !important;
       }
     }
+    .badges { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(78px,100%),1fr)); gap:10px; margin:0 0 12px; }
+    .badges span { display:block; text-align:center; font-size:13px; font-weight:700; line-height:1.35; }
+    .badges img { display:block; width:100%; max-width:88px; height:auto; aspect-ratio:1; object-fit:contain; margin:0 auto 8px; }
+    .credly { display:block; color:var(--accent); font-weight:700; margin-bottom:26px; }
+    .credly:hover, .credly:focus-visible { text-decoration:underline; }
   </style>
 </head>
 <body>
@@ -694,7 +699,7 @@
           <p class="eyebrow">Software Engineer · Information Security</p>
           <h1>Marcio Antonio Silva Alves Junior</h1>
           <p class="hero-copy">
-            Engenharia de software aplicada à segurança: desenvolvimento, AppSec, segurança ofensiva e defensiva, GRC, IA e automação.
+            Desenvolvo sistemas para a gestão municipal e trabalho na segurança dessas aplicações, da revisão de código ao monitoramento em produção.
           </p>
           <div class="actions">
             <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">→</span></a>
@@ -709,7 +714,7 @@
       <div class="facts-grid container">
         <div class="fact"><strong>Engenharia</strong><span>PHP, Python, Node.js e APIs</span></div>
         <div class="fact"><strong>AppSec + Ofensiva</strong><span>SAST, DAST, pentest e ferramentas próprias</span></div>
-        <div class="fact"><strong>Blue Team + GRC</strong><span>SIEM, incidentes, riscos e conformidade</span></div>
+        <div class="fact"><strong>Monitoramento</strong><span>78 agentes Wazuh em produção</span></div>
         <div class="fact"><strong>IA + Automação</strong><span>LLMs, MCP, CI/CD e agentes</span></div>
       </div>
     </div>
@@ -723,13 +728,13 @@
         <div class="about-grid">
           <div class="about-copy">
             <p>
-              Engenheiro de Software e profissional de Segurança da Informação com experiência em desenvolvimento de sistemas, segurança de aplicações, testes ofensivos, monitoramento e resposta a incidentes em ambientes de produção.
+              Na DBSeller, desenvolvo APIs e integrações para serviços públicos municipais. Também investigo eventos de segurança nas aplicações e nos bancos de dados que sustentam esses serviços.
             </p>
             <p>
-              A base em PHP/Laravel, Node.js, Python, APIs e bancos de dados permite atuar do desenho e implementação de soluções até a análise de código, exploração controlada e correção de vulnerabilidades.
+              Trabalho com PHP, Laravel, Node.js e Python. Combino testes automatizados com revisão manual para identificar falhas de segurança, corrigir o código e validar as mudanças.
             </p>
             <p>
-              O trabalho também envolve Blue Team, SIEM, análise de logs, investigação de incidentes, GRC, LGPD, cloud, containers e integração de IA por APIs, agentes e MCP.
+              Implementei o monitoramento com Wazuh e automatizei respostas a tentativas repetidas de acesso. Nos meus projetos, também exploro IA e automação com APIs, agentes e MCP.
             </p>
           </div>
           <ul class="capability-list">
@@ -825,13 +830,12 @@
               <h3>DBSeller Sistemas Integrados</h3>
               <p class="period">Desenvolvedor / Analista de Segurança da Informação · 01/2022 — Atual</p>
               <ul>
-                <li>Desenvolvimento e manutenção de sistemas, APIs e integrações em ambientes reais de produção.</li>
-                <li>Testes manuais e automatizados em aplicações web e APIs.</li>
-                <li>SAST no GitLab e DAST com Burp Suite, OWASP ZAP e ProxyHunter.</li>
-                <li>Validação de SQL Injection, XSS, Path Traversal, falhas de upload, autenticação, autorização e regras de negócio.</li>
-                <li>Correção de vulnerabilidades em PHP/Laravel e colaboração com desenvolvimento e infraestrutura.</li>
-                <li>Monitoramento, análise de logs, investigação de causa raiz, resposta a incidentes e priorização de correções.</li>
-                <li>IAM, automações, documentação técnica e colaboração com desenvolvimento e infraestrutura.</li>
+                <li><strong>Desenvolvimento.</strong> Desenvolvo e mantenho sistemas, APIs e integrações para a gestão municipal.</li>
+                <li><strong>Monitoramento.</strong> Implementei o Wazuh e acompanho eventos de 78 agentes. Criei regras e decodificadores personalizados para interpretar logs de aplicações e bancos de dados.</li>
+                <li><strong>Resposta automatizada.</strong> Integrei os alertas ao Telegram e configurei bloqueios automáticos no firewall quando o número de tentativas de acesso atinge o limite definido em cada regra.</li>
+                <li><strong>Sistemas municipais.</strong> Atuo com e-Cidade, Nota Fiscal Eletrônica, E-Alf, Processo Eletrônico, Portal da Transparência e Central de Matrículas.</li>
+                <li><strong>Segurança de aplicações.</strong> Faço testes manuais em aplicações e APIs, análise estática no GitLab e testes dinâmicos com Burp Suite, OWASP ZAP e ProxyHunter.</li>
+                <li><strong>Correção de falhas.</strong> Investigo incidentes e trabalho com as equipes de desenvolvimento e infraestrutura para priorizar correções, inclusive em aplicações PHP e Laravel.</li>
               </ul>
             </li>
             <li>
@@ -856,6 +860,13 @@
               <li><span class="credential-name">Analista SOC</span><span class="credential-org">IBSEC</span></li>
               <li><span class="credential-name">Pentest</span><span class="credential-org">IBSEC</span></li>
             </ul>
+            <h3>Emblemas digitais</h3>
+            <div class="badges">
+              <span><img src="https://images.credly.com/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" width="88" height="88" referrerpolicy="no-referrer" alt="">CompTIA<br>Security+</span>
+              <span><img src="https://images.credly.com/images/0ca5f542-fb5e-4a22-9b7a-c1a1ce4c3db7/EndpointSecurity.png" width="88" height="88" referrerpolicy="no-referrer" alt="">Cisco<br>Endpoint Security</span>
+              <span><img src="https://images.credly.com/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="88" height="88" referrerpolicy="no-referrer" alt="">Cisco<br>Ethical Hacker</span>
+            </div>
+            <a class="credly" href="https://www.credly.com/users/marcio-antonio.2fd6f8c6/" rel="noreferrer">Verificar emblemas no Credly ↗</a>
             <h3>Formação</h3>
             <ul>
               <li><span class="credential-name">Engenharia de Software</span><span class="credential-org">UniCesumar · Concluído em 2026</span></li>
